@@ -24,8 +24,8 @@ export default function Banner() {
           alt="Second slide"
         />
 <Carousel.Caption>
-            <h3>New Arrivals</h3>
-            <p>Check the latest products</p>
+            <h3>Выходные по новому</h3>
+            <p>Посетите все самые интересные места</p>
           </Carousel.Caption>
         </Carousel.Item>
       </Carousel>
